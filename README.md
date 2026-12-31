@@ -1,90 +1,79 @@
 # Try the Look. — Runway
+### تجربه تعاملی نمایش استایل و محصولات | پروژه نمونه‌کار توسعه فرانت‌اند
 
-A Persian, RTL front-end recreation of an interactive fashion lookbook experience. The page presents six complete outfits in a visual runway-style gallery, with product details and a local style-selection bag.
+این پروژه یک بازسازی مستقل از یک تجربه نمایش محصولات و استایل‌های پوشاک است که با **HTML، CSS و JavaScript خالص** توسعه داده شده است. هدف آن نمایش مهارت در طراحی رابط کاربری تعاملی، ساخت صفحات واکنش‌گرا و پیاده‌سازی منطق سمت مرورگر است.
 
-> **Portfolio project:** built to demonstrate front-end interface development, responsive layout, interaction design, and vanilla JavaScript component logic. This is an independent, non-commercial demo and is not affiliated with or endorsed by Nike or Shopify.
+> این پروژه یک نمونه‌کار مستقل و غیرتجاری است و ادعای همکاری رسمی با Nike یا Shopify ندارد.
 
-## Overview
+## معرفی پروژه
 
-The experience is designed around a focused product-discovery flow:
+در این تجربه، شش استایل پوشاک در یک فضای نمایشی شبیه رانوی ارائه می‌شوند. کاربر می‌تواند میان استایل‌ها جابه‌جا شود، جزئیات محصولات را مشاهده کند و محصولات موردنظرش را در یک فهرست انتخاب محلی قرار دهد.
 
-- Six outfit looks presented in an interactive gallery.
-- Automatic rotation with a five-second interval, plus manual navigation.
-- Numbered progress controls and keyboard navigation.
-- Touch/pointer swipe interaction.
-- An expanded look view with clickable product markers.
-- Product cards with sample prices, size selection, and a local selection bag.
-- Responsive layout for desktop, tablet, and mobile screens.
-- Persian language interface with right-to-left layout.
-- Reduced-motion preference is respected by the automatic playback behavior.
+## قابلیت‌ها
+- نمایش شش استایل در گالری تعاملی
+- جابه‌جایی خودکار هر پنج ثانیه و کنترل دستی
+- نوار پیشرفت شماره‌گذاری‌شده و پیمایش با صفحه‌کلید
+- پشتیبانی از حرکت لمسی و کشیدن صفحه
+- مشاهده جزئیات استایل و نشانگرهای محصولات
+- کارت محصول، قیمت نمونه و انتخاب سایز
+- افزودن و حذف محصول از فهرست انتخاب محلی
+- طراحی واکنش‌گرا برای موبایل، تبلت و دسکتاپ
+- رابط فارسی با چینش راست‌به‌چپ
 
-## Built with
+## فناوری‌های استفاده‌شده
+| فناوری | کاربرد |
+|---|---|
+| HTML5 | ساختار صفحه |
+| CSS3 | طراحی، چیدمان واکنش‌گرا و انیمیشن |
+| JavaScript خالص | منطق گالری و تعاملات |
+| Web APIs | ذخیره‌سازی محلی و رویدادهای مرورگر |
 
-- **HTML5** for semantic page structure.
-- **CSS3** for layout, responsive styling, transitions, and visual presentation.
-- **Vanilla JavaScript** for the custom element, gallery state, navigation, product selection, and local storage.
-- **Browser APIs** including Custom Elements, localStorage, dialogs, pointer events, and media queries.
+این پروژه به فریم‌ورک یا فرایند Build نیاز ندارد.
 
-No framework, package manager, or build step is required.
+## اجرای پروژه
 
-## Run locally
+**ویندوز:** فایل `Run-Windows.bat` را اجرا کنید. در صورت نصب بودن Python، سرور محلی اجرا و صفحه در مرورگر باز می‌شود.
 
-### Windows
-
-1. Download or clone this repository.
-2. Open the project folder.
-3. Double-click `Run-Windows.bat`.
-4. The script starts a local Python HTTP server when Python is available and opens the page in your browser.
-
-If Python is not installed, the batch file falls back to opening `index.html` directly. Some browser features may work more reliably through the local server.
-
-### Any operating system
-
-From the repository root, run:
-
+**سایر سیستم‌عامل‌ها:**
 ```bash
 python -m http.server 8000
 ```
+سپس آدرس `http://localhost:8000` را باز کنید.
 
-Then visit [http://localhost:8000](http://localhost:8000).
-
-## Project structure
-
+## ساختار مخزن
 ```text
-.
+runway-project/
 ├── index.html
 ├── Run-Windows.bat
 ├── README.md
+├── README-EN.md
 ├── README-FA.txt
 ├── PROJECT-INFO.html
 ├── DEPLOY-TO-SERVER.txt
 ├── assets/
-│   └── README.txt
 └── docs/
     ├── DEPLOYMENT.md
     ├── PROJECT-STRUCTURE.md
     └── TEST-REPORT.md
 ```
 
-See [Project Structure](docs/PROJECT-STRUCTURE.md) for a file-by-file explanation and [Deployment](docs/DEPLOYMENT.md) for hosting notes.
+## نکات فنی و محدودیت‌ها
+- کد اصلی صفحه در فایل `index.html` قرار دارد.
+- قیمت‌ها نمونه و آزمایشی‌اند و قیمت واقعی فروشگاه نیستند.
+- فهرست انتخاب محصولات فقط در مرورگر کاربر ذخیره می‌شود؛ پرداخت آنلاین، ثبت سفارش، مدیریت موجودی و پنل مدیریت وجود ندارد.
+- تصاویر، لوگو و فونت از میزبان خارجی بارگذاری می‌شوند و فایل‌های آن‌ها در بسته اولیه موجود نیستند؛ بنابراین نمایش کامل صفحه به اینترنت و در دسترس بودن میزبان وابسته است.
+- پیش از استفاده تجاری یا بازنشر دارایی‌های برندهای دیگر، مجوزهای لازم را بررسی کنید.
 
-## Important implementation notes
+## وضعیت تست
+سلامت ZIP، نحو JavaScript، شناسه‌های تکراری HTML و برخی موارد ساختاری بررسی شده‌اند. تست کامل تعاملی مرورگر و اجرای واقعی فایل BAT روی ویندوز هنوز انجام نشده‌اند. جزئیات در [گزارش تست](docs/TEST-REPORT.md) آمده است.
 
-- The source page is contained in a single `index.html` file, including its styles and JavaScript.
-- Product prices are illustrative sample values, not live store prices.
-- The selection bag is a browser-local demo feature. It does **not** process payments, submit orders, or connect to inventory or a backend.
-- Product destinations and visual assets are loaded from external reference URLs. An internet connection is required for the complete visual experience.
-- The referenced image/font assets are not bundled in this repository. Independent hosting requires obtaining the appropriate asset files and permissions, then updating the asset paths.
-- External product links may change or become unavailable.
+## هدف این نمونه‌کار
+نمایش مهارت در توسعه فرانت‌اند، طراحی تعاملات کاربری، پیاده‌سازی رابط راست‌به‌چپ و ساخت تجربه واکنش‌گرا.
 
-## Validation
+**مهارت‌ها:** HTML · CSS · JavaScript · Responsive UI · Interaction Design · RTL
 
-The delivered source package was checked for ZIP integrity, JavaScript syntax, duplicate HTML IDs, and basic local-reference consistency. A full interactive browser test and a native Windows batch-file test were not completed in the available validation environment. The exact scope and limitations are documented in [the test report](docs/TEST-REPORT.md).
+## نسخه انگلیسی
+برای معرفی پروژه به مخاطبان بین‌المللی، [README انگلیسی](README-EN.md) را ببینید.
 
-## Attribution and usage
-
-Brand names, logos, product imagery, and externally hosted assets remain the property of their respective owners. This repository is an independent portfolio demonstration; it does not claim ownership of third-party brand assets or imply an official partnership. Check permissions and applicable terms before redistributing assets or using the demo commercially.
-
----
-
-**Portfolio focus:** responsive front-end development · interaction design · vanilla JavaScript · RTL interfaces · product discovery UI
+## حقوق دارایی‌ها
+نام برندها، تصاویر محصولات، لوگوها و دارایی‌های اشخاص ثالث متعلق به صاحبان آن‌ها هستند. پیش از بازنشر یا استفاده تجاری، مجوزهای مربوط را بررسی کنید.
